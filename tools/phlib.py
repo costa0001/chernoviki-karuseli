@@ -12,8 +12,11 @@ def photo(img, pos='center', dark=.0):
 
 GRAD = '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,30,.45) 0%,rgba(6,14,30,0) 14%,rgba(6,14,30,0) 50%,rgba(6,14,30,.78) 74%,rgba(6,14,30,.93) 100%)"></div>'
 
+NOWRAP = '<style>.y,.mk{white-space:nowrap}</style>'
+
 def top(i, n, last=False):
-    return f'<div class="top" style="color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7)"><span>@bravo.konstantin</span><span>{i} / {n}{"" if last else " &rarr;"}</span></div>'
+    # счётчик слайдов не рисуем: Instagram показывает свой «1/11» в том же углу
+    return NOWRAP + '<div class="top" style="color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7)"><span>@bravo.konstantin</span><span></span></div>'
 
 def ph(i, n, img, title, text='', tag=None, pos='center', h1=72, extra=''):
     t = chipY(tag) if tag else ''
