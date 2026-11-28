@@ -7,10 +7,10 @@ def chipY(t):
     return f'<div style="display:inline-block;background:{Y};color:{NV};font-weight:800;font-size:30px;letter-spacing:3px;padding:8px 22px;border-radius:10px;text-transform:uppercase">{t}</div>'
 
 def photo(img, pos='center', dark=.0):
-    return (f'<img src="file://{P}{img}.jpg" style="position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;object-position:{pos}">'
-            f'<div style="position:absolute;inset:0;background:rgba(6,14,30,{dark})"></div>')
+    return (f'<img src="file://{P}{img}.jpg" style="position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;object-position:{pos};filter:saturate(1.45) contrast(1.1) brightness(1.12)">'
+            f'<div style="position:absolute;inset:0;background:rgba(6,14,30,{dark*0.72:.2f})"></div>')
 
-GRAD = '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,30,.6) 0%,rgba(6,14,30,0) 22%,rgba(6,14,30,0) 42%,rgba(6,14,30,.88) 70%,rgba(6,14,30,.96) 100%)"></div>'
+GRAD = '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,30,.45) 0%,rgba(6,14,30,0) 14%,rgba(6,14,30,0) 50%,rgba(6,14,30,.78) 74%,rgba(6,14,30,.93) 100%)"></div>'
 
 def top(i, n, last=False):
     return f'<div class="top" style="color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7)"><span>@bravo.konstantin</span><span>{i} / {n}{"" if last else " &rarr;"}</span></div>'
