@@ -45,6 +45,8 @@
 - p/DeuROOGAnlX: одиночное видео, реклама курса.
 - p/Df9btRLtwje: одиночное видео-мем (@alexpokatovichh).
 - p/DgKoRcEIYVI, p/DgKM81DIqIm, p/DgGZd5NRmzY, p/DgDmdpRA-01, p/DgC7m2Qq0b6, p/DgBdP2AxLz0, p/Df9MaWDR3Yi, p/Df9gqZyRmfV, p/Df9HPhfxUJu, p/Df7I-CNO8u3, p/DfzqL-YIIuR, p/Dfrwx8YNGoM: одиночные фото (проверено 30.11).
+- p/DgTDUUvtEHC (реклама конференции), p/Df1IstwRj_i: одиночные фото (01.12).
+- p/DgVUeZ2EXYq: карусель из видео на английском (@sebastianhardy_), пропущено 01.12.
 
 | p/DfoT-1GAMIa (ответственность, @yana.notes) | 2026-11-29-vybor-dohod | 29.11 9:05 Берлин |
 | p/Df7MkRNKLmb (промт цифрового продукта, @alievy_family_) | 2026-11-29-produkt-promt-dohod | 29.11 11:00 Берлин |
@@ -54,6 +56,8 @@
 | p/DgMwPVskWoP (семейный код «зарядка», @nayka_ycnexa) | 2026-12-01-kod-zaryadka-dohod | 01.12 11:00 Берлин |
 | p/Df7QPw_kfaZ (5 миссий до 2027, @garyvee) | 2026-12-02-5-missij-2027-dohod | 02.12 9:05 Берлин |
 | p/DfmNg_bkfjr (UGC-удалёнка, @alex_brain) | 2026-12-02-ugc-udalenka-dohod | 02.12 11:00 Берлин |
+| p/DfYstT9kQ3q (5 мини-продуктов за вечер, @adamova_project) | 2026-12-03-mini-produkty-za-vecher-dohod | 03.12 9:05 Берлин |
+| p/DgYDngPpS6q (9 программ от Claude, @vitaly.vlada) | 2026-12-03-ii-9-programm-dohod | 03.12 11:00 Берлин |
 
 ## Ещё не обработанные ссылки /p/ (полный проход чата 28.11, всего в чате 80 ссылок, остальные reels)
 - 30.11: в чате 212 ссылок. Осталась 1 карусель: p/DfsMGtqCIy7 («7 стран, где можно спокойно жить», @sergey_lamotkin, 11 слайдов) — тема эмиграции/стран и много сомнительных фактов, брать только после проверки каждого пункта.
@@ -61,6 +65,8 @@
 (Проверить, что это карусели. Ссылка Df9G1-Pja9J в чате не нашлась текстом: возможно, пользователь прислал её отдельно.)
 
 ## Уроки запусков
+- 01.12: в чате нашлось 3 новых /p/; после них из непроверенных остаются p/DfsMGtqCIy7 (страны, только после проверки фактов), p/DfkoNBlSLl4, p/DfhKYqfMAuU, p/DfSIQhgNOfa, p/DfMdvqyo0jX.
+- 01.12: через ~5 минут после старта скриншоты Chrome стали зависать на всех вкладках (JS работал). Фото Unsplash в облако не перенести (images.unsplash.com закрыт прокси, Downloads не подключена). Сделаны яркие градиентные слайды без фото: tools/dohod1203.py (функции G, cover, niche, lst, cta). Это запасной вариант дизайна, когда фото недоступны.
 - 28.11 утренний запуск закончился за 1 минуту без результата (вероятно, Chrome/компьютер был недоступен). Первым делом проверь tabs_context_mcp; если Chrome недоступен, отправь push и НЕ завершай молча.
 - Сбор ссылок в Telegram: долгий скролл запускать фоном (async IIFE, результат в window._seen), иначе JS падает по таймауту 45 с; потом опрашивать.
 - Скачивание JSON с фото: Chrome сохраняет файл только из АКТИВНОЙ вкладки и один раз на сайт. Делай tabs_create_mcp (новая вкладка становится активной), открывай чистый сайт (example.com / example.org / example.net) с id фото в #hash и оттуда fetch + скачивание.
