@@ -47,6 +47,8 @@
 - p/DgKoRcEIYVI, p/DgKM81DIqIm, p/DgGZd5NRmzY, p/DgDmdpRA-01, p/DgC7m2Qq0b6, p/DgBdP2AxLz0, p/Df9MaWDR3Yi, p/Df9gqZyRmfV, p/Df9HPhfxUJu, p/Df7I-CNO8u3, p/DfzqL-YIIuR, p/Dfrwx8YNGoM: одиночные фото (проверено 30.11).
 - p/DgTDUUvtEHC (реклама конференции), p/Df1IstwRj_i: одиночные фото (01.12).
 - p/DgVUeZ2EXYq: карусель из видео на английском (@sebastianhardy_), пропущено 01.12.
+- p/DgZQV9KshBT (фото-мем, англ.), p/DgX5GYxo3yp (Япония, выплаты), p/Df4Hp8auRft (курсы вузов Швейцарии): одиночные фото (03.12).
+- p/DgXyoj2kj5g: одиночное видео (@marina_barishpolets), 03.12.
 
 | p/DfoT-1GAMIa (ответственность, @yana.notes) | 2026-11-29-vybor-dohod | 29.11 9:05 Берлин |
 | p/Df7MkRNKLmb (промт цифрового продукта, @alievy_family_) | 2026-11-29-produkt-promt-dohod | 29.11 11:00 Берлин |
@@ -58,6 +60,10 @@
 | p/DfmNg_bkfjr (UGC-удалёнка, @alex_brain) | 2026-12-02-ugc-udalenka-dohod | 02.12 11:00 Берлин |
 | p/DfYstT9kQ3q (5 мини-продуктов за вечер, @adamova_project) | 2026-12-03-mini-produkty-za-vecher-dohod | 03.12 9:05 Берлин |
 | p/DgYDngPpS6q (9 программ от Claude, @vitaly.vlada) | 2026-12-03-ii-9-programm-dohod | 03.12 11:00 Берлин |
+| p/Dfm0O3cpez3 (скриншот профиля в ИИ, @lena.mint) | 2026-12-04-ii-audit-profilya-dohod | 04.12 9:05 Берлин |
+| p/DgH2yDJjXl- (Норвегия и нефтяной фонд, @motiv_tm) | 2026-12-04-norvegiya-fond-dohod | 04.12 11:00 Берлин |
+| p/DgMyXcAEvIy (LongCat-Video, @ythemark) | 2026-12-05-ii-video-longcat-dohod | 05.12 9:05 Берлин |
+| p/Df25M7oEoF1 (10 правил дорогого эксперта, @bablomator) | 2026-12-05-10-pravil-dorogoj-ekspert-dohod | 05.12 11:00 Берлин |
 
 ## Ещё не обработанные ссылки /p/ (полный проход чата 28.11, всего в чате 80 ссылок, остальные reels)
 - 30.11: в чате 212 ссылок. Осталась 1 карусель: p/DfsMGtqCIy7 («7 стран, где можно спокойно жить», @sergey_lamotkin, 11 слайдов) — тема эмиграции/стран и много сомнительных фактов, брать только после проверки каждого пункта.
@@ -65,6 +71,9 @@
 (Проверить, что это карусели. Ссылка Df9G1-Pja9J в чате не нашлась текстом: возможно, пользователь прислал её отдельно.)
 
 ## Уроки запусков
+- 03.12: в чате 141 ссылка. Остались карусели в запасе: p/Df-FzhMCFrv («10 фраз дорогого эксперта», @bablomator, 13 слайдов; похожа на уже взятую Df25M7oEoF1, ставить не раньше чем через неделю), p/DfmezftHLzV (Claude skills, на английском, @create_daniel2), p/DfsMGtqCIy7 (страны, только после проверки фактов). Не проверены: p/DfkoNBlSLl4, p/DfhKYqfMAuU, p/DfSIQhgNOfa, p/DfMdvqyo0jX.
+- 03.12: окно Chrome сейчас 1540×656 css px (DPR 1.25). Фото снимал парами по 524.8×656 в fixed-контейнере на example.com (стили example.com удалить), zoom (0,0,1050,656) БЕЗ scale → 1313×820, резать пополам. С параметром scale файл сохраняется уменьшенным, не использовать. Скрипт tools/dohod1205.py: градиенты dohod1203 + фото phlib.
+- 03.12: в подписи не писать «что я поправил по сравнению с исходной каруселью» (ссылка на чужой пост); правки по фактам только в отчёт Константину.
 - 01.12: в чате нашлось 3 новых /p/; после них из непроверенных остаются p/DfsMGtqCIy7 (страны, только после проверки фактов), p/DfkoNBlSLl4, p/DfhKYqfMAuU, p/DfSIQhgNOfa, p/DfMdvqyo0jX.
 - 01.12: через ~5 минут после старта скриншоты Chrome стали зависать на всех вкладках (JS работал). Фото Unsplash в облако не перенести (images.unsplash.com закрыт прокси, Downloads не подключена). Сделаны яркие градиентные слайды без фото: tools/dohod1203.py (функции G, cover, niche, lst, cta). Это запасной вариант дизайна, когда фото недоступны.
 - 28.11 утренний запуск закончился за 1 минуту без результата (вероятно, Chrome/компьютер был недоступен). Первым делом проверь tabs_context_mcp; если Chrome недоступен, отправь push и НЕ завершай молча.
