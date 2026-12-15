@@ -41,13 +41,12 @@ s[12]=txt(12,'Первый месяц <span class="y">работы</span>',
 s[13]=txt(13,'Сколько стоит <span class="y">промедление</span>',
  'Один клиент приносит вам <b>2 000 €</b> чистой прибыли.<br>Каждую неделю вы недополучаете хотя бы одного.<br><br>Это <span class="y">8 000 €</span> в месяц.<br><span class="y">96 000 €</span> в год.<br>За три года <span class="y">288 000 €</span>.<br><br>Это дом в Испании с видом на море, который вы так и не купили.')
 s[14]=S(14,N,box(f'''<div style="font-weight:800;font-size:44px;color:{Y};letter-spacing:3px">В ЭТОМ МЕСЯЦЕ</div>
-<div style="display:flex;justify-content:center;gap:40px;margin-top:30px">{''.join(f'<div style="width:230px;height:230px;border-radius:30px;border:5px solid {Y};display:flex;align-items:center;justify-content:center;font-weight:800;font-size:150px;color:{Y}">{n}</div>' for n in (1,2))}</div>
 <h1 style="font-size:82px;margin-top:40px">Только <span class="y">2 места</span></h1>
 <div class="p" style="font-size:46px;margin-top:26px;line-height:1.34">Каждому клиенту я отдаю личное время и отвечаю за его результат. Поэтому больше двух человек в месяц я не беру.</div>''',center=True))
 s[15]=txt(15,'Главный <span class="y">вывод</span>',
- 'Я не продаю своё время. Я выбираю людей, с которыми результат становится <b>неизбежным</b>.<br><br>Узнали себя в «не беру»? Это не приговор, а список того, что стоит изменить уже сегодня.')
+ 'Я выбираю людей, с которыми результат становится <b>неизбежным</b>.<br><br>Узнали себя в «не беру»? Это не приговор, а список того, что стоит изменить уже сегодня.')
 s[16]=S(16,N,box(f'''<h1 style="font-size:74px;text-transform:none;line-height:1.12">Узнали себя в <span class="y">«беру»</span>?</h1>
 <div class="p" style="font-size:46px;margin-top:28px">Напишите мне в личные сообщения слово</div>
 <div style="margin-top:36px;background:{Y};color:{NV};padding:38px 20px;border-radius:18px;box-shadow:0 0 60px rgba(245,197,66,.35)"><div style="font-weight:800;font-size:104px;line-height:1">«ЛИЧНО»</div><div style="font-weight:600;font-size:40px;margin-top:14px">отвечу сам и скажу, подходите ли вы</div></div>
-<div class="p" style="font-size:42px;margin-top:34px">Осталось 2 места. Когда они займут&shy;ся, запись закроется до следующего месяца</div>''',center=True),last=True)
+<div class="p" style="font-size:42px;margin-top:34px">Осталось 2 места. Когда они займут&shy;ся, запись закроется</div>''',center=True),last=True)
 render(s,'/home/claude/work/out_otbor2')
